@@ -18,9 +18,10 @@ BBOX = tuple(CITIES[CITY]["bbox"])  # south, west, north, east
 OUT = OUT / CITY
 CACHE = CACHE / CITY
 MIRRORS = [
-    "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
     "https://overpass-api.de/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter",
     "https://overpass.private.coffee/api/interpreter",
+    "https://maps.mail.ru/osm/tools/overpass/api/interpreter",  # last: self-signed cert fails on some machines
 ]
 
 
@@ -28,19 +29,21 @@ def overpass(query, name):
     CACHE.mkdir(parents=True, exist_ok=True)
     f = CACHE / f"{name}.json"
     if f.exists():
-        return json.loads(f.read_text())
+        return json.loads(f.read_text(encoding="utf-8"))
     body = urllib.parse.urlencode({"data": query}).encode()
-    for url in MIRRORS * 2:
-        try:
-            req = urllib.request.Request(url, data=body, headers={"User-Agent": "flat-finder/0.1"})
-            raw = urllib.request.urlopen(req, timeout=300).read()
-            data = json.loads(raw)
-            f.write_bytes(raw)
-            return data
-        except Exception as e:
-            print("mirror failed", url, e, flush=True)
-            time.sleep(10)
-    raise SystemExit("all Overpass mirrors failed")
+    for attempt in range(4):  # the public mirrors are often briefly overloaded; ride it out
+        for url in MIRRORS:
+            try:
+                req = urllib.request.Request(url, data=body, headers={"User-Agent": "flat-finder/0.1"})
+                raw = urllib.request.urlopen(req, timeout=300).read()
+                data = json.loads(raw)  # non-JSON (rate-limit/error page) raises and we move on
+                f.write_bytes(raw)
+                return data
+            except Exception as e:
+                print("mirror failed", url, str(e)[:90], flush=True)
+                time.sleep(3)
+        time.sleep(15 * (attempt + 1))
+    raise RuntimeError(f"all Overpass mirrors failed for {name}")
 
 
 def _pts(geom):
@@ -102,18 +105,32 @@ def main():
     (OUT / "osm_areas.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": feats}))
     print("areas", len(feats))
 
-    blds = overpass(f'[out:json][timeout:280];way["building"]{bb};out geom;', "buildings")
-    bf = []
-    for el in blds["elements"]:
-        if "geometry" not in el:
-            continue
-        r = _pts(el["geometry"])
-        if r[0] != r[-1]:
-            r.append(r[0])
-        bf.append({"type": "Feature", "properties": {"osm": el["id"], "h": height_of(el.get("tags", {}))},
-                   "geometry": {"type": "Polygon", "coordinates": [r]}})
+    # every building in a whole metro in one query overloads the public mirrors (502s); tile the bbox.
+    # Successful tiles are cached, so a failed tile can be filled by simply re-running; we never abort.
+    bf, seen, failed, ROWS, COLS = [], set(), [], 6, 6
+    for i in range(ROWS):
+        for j in range(COLS):
+            ts, tn = s + (n - s) * i / ROWS, s + (n - s) * (i + 1) / ROWS
+            tw, te = w + (e - w) * j / COLS, w + (e - w) * (j + 1) / COLS
+            tbb = f"({ts:.5f},{tw:.5f},{tn:.5f},{te:.5f})"
+            try:
+                blds = overpass(f'[out:json][timeout:180];way["building"]{tbb};out geom;', f"buildings_{i}_{j}")
+            except RuntimeError as e:
+                failed.append((i, j))
+                print("  tile failed, skipping:", e, flush=True)
+                continue
+            for el in blds["elements"]:
+                if "geometry" not in el or el["id"] in seen:  # tiles overlap on shared ways
+                    continue
+                seen.add(el["id"])
+                r = _pts(el["geometry"])
+                if r[0] != r[-1]:
+                    r.append(r[0])
+                bf.append({"type": "Feature", "properties": {"osm": el["id"], "h": height_of(el.get("tags", {}))},
+                           "geometry": {"type": "Polygon", "coordinates": [r]}})
+            print(f"buildings tile {i},{j}: {len(bf)} total", flush=True)
     (OUT / "osm_buildings.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": bf}))
-    print("buildings", len(bf))
+    print("buildings", len(bf), "| failed tiles (re-run to fill):", failed)
 
 
 POI_QUERY = """[out:json][timeout:280];(

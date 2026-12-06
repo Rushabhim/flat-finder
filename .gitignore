@@ -7,6 +7,10 @@ web/dist/
 __pycache__/
 .pytest_cache/
 .gstack/
+.venv/
+.env
+pipeline/_*.py
+pipeline/_*.png
 
 pipeline/cache_*.log
 data/verified/*-ai.json.bak

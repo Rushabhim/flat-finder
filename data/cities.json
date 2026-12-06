@@ -1,5 +1,8 @@
 {
   "gurgaon": { "name": "Gurugram", "magicbricks": "gurgaon", "bbox": [28.33, 76.88, 28.55, 77.16], "center": [77.065, 28.425], "zoom": 12.4 },
   "bangalore": { "name": "Bengaluru", "magicbricks": "bangalore", "bbox": [12.80, 77.40, 13.20, 77.80], "center": [77.60, 12.97], "zoom": 11.4 },
-  "mumbai": { "name": "Mumbai", "magicbricks": "mumbai", "bbox": [18.89, 72.77, 19.30, 73.05], "center": [72.88, 19.08], "zoom": 11.4 }
+  "mumbai": { "name": "Mumbai", "magicbricks": "mumbai", "bbox": [18.89, 72.77, 19.30, 73.05], "center": [72.88, 19.08], "zoom": 11.4 },
+  "pune": { "name": "Pune", "magicbricks": "pune", "bbox": [18.40, 73.70, 18.68, 74.00], "center": [73.86, 18.52], "zoom": 11.0 },
+  "hyderabad": { "name": "Hyderabad", "magicbricks": "hyderabad", "bbox": [17.25, 78.30, 17.57, 78.62], "center": [78.47, 17.42], "zoom": 10.8 },
+  "delhi": { "name": "New Delhi", "magicbricks": "new-delhi", "bbox": [28.40, 76.95, 28.75, 77.35], "center": [77.21, 28.61], "zoom": 10.8 }
 }

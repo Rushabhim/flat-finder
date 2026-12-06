@@ -10,6 +10,7 @@ otherwise the plan is flagged for review rather than published.
 """
 import hashlib
 import json
+import os
 import pathlib
 import re
 import sys
@@ -131,7 +132,8 @@ def judge(r, jev):
 
 def main(city="gurgaon"):
     data = json.loads((ROOT.parent / "web" / "public" / "data" / f"{city}.json").read_text())
-    jev = json.loads((ROOT.parent / "data" / "verified" / f"{city}-ai.json").read_text())["plans"]
+    jev_file = ROOT.parent / "data" / "verified" / f"{city}-ai.json"
+    jev = json.loads(jev_file.read_text())["plans"] if jev_file.exists() else {}  # OCR-only when Jev is unavailable
     jobs, sid_of = [], {}
     for s in data["societies"]:
         for b, urls in (s.get("plan_links") or {}).items():
@@ -139,13 +141,15 @@ def main(city="gurgaon"):
                 jobs.append((u, b))
                 sid_of[u] = s["id"]
     out = {}
-    with ProcessPoolExecutor(max_workers=6) as ex:
+    workers = min(4, (os.cpu_count() or 4))  # each RapidOCR process loads its own ONNX models
+    with ProcessPoolExecutor(max_workers=workers) as ex:
         for i, (u, r) in enumerate(ex.map(read_image, jobs, chunksize=8), 1):
             r["sid"] = sid_of[u]
             out[u] = judge(r, jev.get(u)) if "bedrooms" in r else r
             if i % 200 == 0:
                 print(f"{i}/{len(jobs)}", flush=True)
-    (ROOT.parent / "data" / "verified" / f"{city}-ocr.json").write_text(json.dumps({"engine": "macOS Vision OCR + Jev check", "plans": out}, indent=0))
+    engine = "RapidOCR + Jev check" if jev else "RapidOCR"
+    (ROOT.parent / "data" / "verified" / f"{city}-ocr.json").write_text(json.dumps({"engine": engine, "plans": out}, indent=0))
     from collections import Counter
     print(Counter(r["status"] for r in out.values()).most_common())
     print("societies with a read plan", len({r["sid"] for r in out.values() if r["status"] == "read"}))
