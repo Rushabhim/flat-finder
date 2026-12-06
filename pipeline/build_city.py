@@ -230,9 +230,10 @@ def main(city="gurgaon"):
     located = [p for p in raw if p.get("lat") and p.get("lng") and s_lat < p["lat"] < n_lat and w_lng < p["lng"] < e_lng]
     not_located = len(raw) - len(located)
     projects = dedupe(located)
-    areas = json.loads((out / "osm_areas.geojson").read_text())["features"]
+    areas = json.loads((out / "osm_areas.geojson").read_text(encoding="utf-8"))["features"]
     area_grid = Grid(areas, lambda a: geo.centroid(a["geometry"]["coordinates"][0]))
-    blds = json.loads((out / "osm_buildings.geojson").read_text())["features"]
+    blds_file = out / "osm_buildings.geojson"  # display-only footprints; fall back to generated towers if absent
+    blds = json.loads(blds_file.read_text(encoding="utf-8"))["features"] if blds_file.exists() else []
     for b in blds:
         b["_c"] = geo.centroid(b["geometry"]["coordinates"][0])
     bld_grid = Grid(blds, lambda b: b["_c"])

@@ -1,0 +1,920 @@
+{
+"engine": "RapidOCR",
+"plans": {
+"https://img.staticmb.com/mbimages/project/2019/03/04/Floor-Plan-19-Shilpa-Dacha-Bangalore-5122203_540_800.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 4,
+"sid": "s5122203",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2019/03/04/Floor-Plan-20-Shilpa-Dacha-Bangalore-5122203_540_800.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 4,
+"sid": "s5122203",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2022/09/12/Floor-Plan-27-Shilpa-Dacha-Bangalore-5122203_600_800.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 5,
+"sid": "s5122203",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2023/09/28/Floor-Plan-2-Orchid-Platinum-Bangalore-5417121_1200_1600.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5417121",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2023/09/28/Floor-Plan-3-Orchid-Platinum-Bangalore-5417121_1200_1600.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5417121",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2023/09/28/Floor-Plan-4-Orchid-Platinum-Bangalore-5417121_1200_1600.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5417121",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2023/09/28/Floor-Plan-6-Orchid-Platinum-Bangalore-5417121_1200_1600.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 4,
+"sid": "s5417121",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2025/08/23/Floor-Plan-16-Golden-Panorama-Bangalore-5006246_691_529.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5006246",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2025/08/23/Floor-Plan-17-Golden-Panorama-Bangalore-5006246_637_400.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5006246",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2025/08/23/Floor-Plan-18-Golden-Panorama-Bangalore-5006246_550_475.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5006246",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2025/08/23/Floor-Plan-14-Golden-Panorama-Bangalore-5006246_732_570.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5006246",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2025/08/23/Floor-Plan-15-Golden-Panorama-Bangalore-5006246_727_589.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5006246",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2020/06/05/Floor-Plan-14-Learning-To-Fly-Bangalore-5033875_833_1500.jpg": {
+"bedrooms": [],
+"n_sizes": 8,
+"bhk_listed": 3,
+"sid": "s5033875",
+"status": "bedrooms not found"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-10-Learning-To-Fly-Bangalore-5033875_557_925.jpg": {
+"bedrooms": [
+{
+"label": "Guestbedroom",
+"ft": [
+12.0,
+14.25
+]
+},
+{
+"label": "Masterbedroom",
+"ft": [
+12.5,
+15.75
+]
+}
+],
+"n_sizes": 11,
+"bhk_listed": 3,
+"sid": "s5033875",
+"min_short": 12.0,
+"status": "found 2 bedrooms for 3 BHK"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-26-Learning-To-Fly-Bangalore-5033875_546_1409.JPG": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5033875",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-11-Learning-To-Fly-Bangalore-5033875_514_854.jpg": {
+"bedrooms": [
+{
+"label": "Guestbedroom",
+"ft": [
+12.25,
+13.0
+]
+},
+{
+"label": "Masterbedroom",
+"ft": [
+12.25,
+20.5
+]
+}
+],
+"n_sizes": 7,
+"bhk_listed": 4,
+"sid": "s5033875",
+"min_short": 12.25,
+"status": "found 2 bedrooms for 4 BHK"
+},
+"https://img.staticmb.com/mbimages/project/2022/11/14/Floor-Plan-10-GRC-Shreekrish-Bangalore-5336355_1200_1600.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5336355",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2022/11/14/Floor-Plan-11-GRC-Shreekrish-Bangalore-5336355_1200_1600.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5336355",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2022/11/14/Floor-Plan-12-GRC-Shreekrish-Bangalore-5336355_1200_1600.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5336355",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2022/11/14/Floor-Plan-13-GRC-Shreekrish-Bangalore-5336355_1200_1600.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5336355",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2022/11/14/Floor-Plan-15-GRC-Shreekrish-Bangalore-5336355_1200_1600.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5336355",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2022/11/14/Floor-Plan-16-GRC-Shreekrish-Bangalore-5336355_1200_1600.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5336355",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2025/09/29/Floor-Plan-24-DSR-White-Waters-Bangalore-5041079_535_498.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5041079",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2025/09/29/Floor-Plan-25-DSR-White-Waters-Bangalore-5041079_556_500.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5041079",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2025/09/29/Floor-Plan-26-DSR-White-Waters-Bangalore-5041079_539_362.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5041079",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2025/09/29/Floor-Plan-27-DSR-White-Waters-Bangalore-5041079_552_374.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5041079",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2025/05/24/Floor-Plan-1-Construction-of-346-DUs-Byatrayanpura-Bangalore-5432241_443_456.jpg": {
+"bedrooms": [
+{
+"label": "BEDROOM",
+"ft": [
+9.186,
+9.449
+]
+}
+],
+"n_sizes": 2,
+"bhk_listed": 1,
+"sid": "s5432241",
+"min_short": 9.186,
+"status": "read",
+"checked_by": "OCR"
+},
+"https://img.staticmb.com/mbimages/project/2025/07/10/Floor-Plan-18-SBR-Global-Queens-Ville-Bangalore-5433645_1257_1850.jpg": {
+"bedrooms": [
+{
+"label": "BEDROOM",
+"ft": [
+10.0,
+11.0
+]
+}
+],
+"n_sizes": 2,
+"bhk_listed": 2,
+"sid": "s5433645",
+"min_short": 10.0,
+"status": "found 1 bedrooms for 2 BHK"
+},
+"https://img.staticmb.com/mbimages/project/2025/07/09/Floor-Plan-3-SBR-Global-Queens-Ville-Bangalore-5433645_1321_2000.jpg": {
+"bedrooms": [],
+"n_sizes": 1,
+"bhk_listed": 3,
+"sid": "s5433645",
+"status": "bedrooms not found"
+},
+"https://img.staticmb.com/mbimages/project/2025/07/09/Floor-Plan-4-SBR-Global-Queens-Ville-Bangalore-5433645_1339_2000.jpg": {
+"bedrooms": [
+{
+"label": "BEDROOM",
+"ft": [
+11.75,
+17.25
+]
+},
+{
+"label": "M.BEDROOM",
+"ft": [
+10.833,
+20.0
+]
+}
+],
+"n_sizes": 3,
+"bhk_listed": 3,
+"sid": "s5433645",
+"min_short": 10.833,
+"status": "found 2 bedrooms for 3 BHK"
+},
+"https://img.staticmb.com/mbimages/project/2025/02/10/Floor-Plan-16-Sobha-Morzaria-Grandeur-Bangalore-5090818_1200_1600.jpg": {
+"bedrooms": [
+{
+"label": "BEDROOM-02",
+"ft": [
+13.78,
+13.944
+]
+},
+{
+"label": "BEDROOM-01",
+"ft": [
+13.123,
+16.404
+]
+},
+{
+"label": "BEDROOM-03",
+"ft": [
+11.811,
+13.123
+]
+}
+],
+"n_sizes": 8,
+"bhk_listed": 3,
+"sid": "s5090818",
+"min_short": 11.811,
+"status": "read",
+"checked_by": "OCR"
+},
+"https://img.staticmb.com/mbimages/project/2025/02/10/Floor-Plan-17-Sobha-Morzaria-Grandeur-Bangalore-5090818_1200_1600.jpg": {
+"bedrooms": [
+{
+"label": "BEDROOM-01",
+"ft": [
+11.155,
+15.912
+]
+},
+{
+"label": "BEDROOM-03",
+"ft": [
+13.615,
+16.076
+]
+},
+{
+"label": "BEDROOM-02",
+"ft": [
+10.991,
+13.123
+]
+}
+],
+"n_sizes": 7,
+"bhk_listed": 3,
+"sid": "s5090818",
+"min_short": 10.991,
+"status": "read",
+"checked_by": "OCR"
+},
+"https://img.staticmb.com/mbimages/project/2025/02/10/Floor-Plan-18-Sobha-Morzaria-Grandeur-Bangalore-5090818_1200_1600.jpg": {
+"bedrooms": [
+{
+"label": "BEDROOM-02",
+"ft": [
+13.123,
+15.584
+]
+},
+{
+"label": "BEDROOM-01",
+"ft": [
+12.795,
+19.357
+]
+},
+{
+"label": "BEDROOM-03",
+"ft": [
+12.795,
+14.108
+]
+}
+],
+"n_sizes": 9,
+"bhk_listed": 3,
+"sid": "s5090818",
+"min_short": 12.795,
+"status": "read",
+"checked_by": "OCR"
+},
+"https://img.staticmb.com/mbimages/project/2025/02/10/Floor-Plan-20-Sobha-Morzaria-Grandeur-Bangalore-5090818_1200_1600.jpg": {
+"bedrooms": [
+{
+"label": "BEDROOM-02",
+"ft": [
+13.78,
+14.436
+]
+},
+{
+"label": "BEDROOM-01",
+"ft": [
+14.436,
+16.732
+]
+},
+{
+"label": "BEDROOM-03",
+"ft": [
+13.78,
+15.584
+]
+},
+{
+"label": "BEDROOM-04",
+"ft": [
+13.78,
+16.732
+]
+}
+],
+"n_sizes": 11,
+"bhk_listed": 4,
+"sid": "s5090818",
+"min_short": 13.78,
+"status": "read",
+"checked_by": "OCR"
+},
+"https://img.staticmb.com/mbimages/project/2025/02/10/Floor-Plan-21-Sobha-Morzaria-Grandeur-Bangalore-5090818_1200_1600.jpg": {
+"bedrooms": [
+{
+"label": "BEDROOM-02",
+"ft": [
+13.878,
+14.436
+]
+},
+{
+"label": "BEDROOM-03",
+"ft": [
+13.78,
+15.584
+]
+},
+{
+"label": "BEDROOM-04",
+"ft": [
+13.78,
+16.732
+]
+},
+{
+"label": "BEDROOM-01",
+"ft": [
+14.436,
+16.732
+]
+}
+],
+"n_sizes": 9,
+"bhk_listed": 4,
+"sid": "s5090818",
+"min_short": 13.78,
+"status": "read",
+"checked_by": "OCR"
+},
+"https://img.staticmb.com/mbimages/project/2024/07/02/Floor-Plan-3-Abhi-Homes-Bangalore-5335287_560_456.JPG": {
+"bedrooms": [
+{
+"label": "MBEDROOM",
+"ft": [
+9.843,
+10.499
+]
+}
+],
+"n_sizes": 1,
+"bhk_listed": 1,
+"sid": "s5335287",
+"min_short": 9.843,
+"status": "read",
+"checked_by": "OCR"
+},
+"https://img.staticmb.com/mbimages/project/2024/07/02/Floor-Plan-4-Abhi-Homes-Bangalore-5335287_510_800.JPG": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 1,
+"sid": "s5335287",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2024/07/02/Floor-Plan-5-Abhi-Homes-Bangalore-5335287_551_368.JPG": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5335287",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2024/07/02/Floor-Plan-6-Abhi-Homes-Bangalore-5335287_570_681.JPG": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5335287",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2024/08/28/Floor-Plan-11-Abhi-Homes-Bangalore-5335287_1200_1600.jpg": {
+"bedrooms": [],
+"n_sizes": 1,
+"bhk_listed": 2,
+"sid": "s5335287",
+"status": "bedrooms not found"
+},
+"https://img.staticmb.com/mbimages/project/2018/04/26/Floor-Plan-4-Eshwaree-Orchids-Bangalore-5115121_833_800.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5115121",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2018/04/26/Floor-Plan-5-Eshwaree-Orchids-Bangalore-5115121_760_800.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5115121",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2020/09/02/Floor-Plan-8-Eshwaree-Orchids-Bangalore-5115121_1067_1000.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5115121",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2025/07/26/Floor-Plan-19-Surbacon-Cedar-Bangalore-5178463_1414_2000.jpg": {
+"bedrooms": [
+{
+"label": "Bedroom",
+"ft": [
+10.0,
+11.167
+]
+}
+],
+"n_sizes": 2,
+"bhk_listed": 2,
+"sid": "s5178463",
+"min_short": 10.0,
+"status": "found 1 bedrooms for 2 BHK"
+},
+"https://img.staticmb.com/mbimages/project/2025/07/26/Floor-Plan-20-Surbacon-Cedar-Bangalore-5178463_1414_2000.jpg": {
+"bedrooms": [],
+"n_sizes": 1,
+"bhk_listed": 2,
+"sid": "s5178463",
+"status": "bedrooms not found"
+},
+"https://img.staticmb.com/mbimages/project/2025/07/26/Floor-Plan-22-Surbacon-Cedar-Bangalore-5178463_1414_2000.jpg": {
+"bedrooms": [
+{
+"label": "Bedroom",
+"ft": [
+10.167,
+12.75
+]
+}
+],
+"n_sizes": 2,
+"bhk_listed": 2,
+"sid": "s5178463",
+"min_short": 10.167,
+"status": "found 1 bedrooms for 2 BHK"
+},
+"https://img.staticmb.com/mbimages/project/2025/07/26/Floor-Plan-15-Surbacon-Cedar-Bangalore-5178463_1414_2000.jpg": {
+"bedrooms": [
+{
+"label": "Bedroom",
+"ft": [
+11.833,
+13.0
+]
+}
+],
+"n_sizes": 1,
+"bhk_listed": 3,
+"sid": "s5178463",
+"min_short": 11.833,
+"status": "found 1 bedrooms for 3 BHK"
+},
+"https://img.staticmb.com/mbimages/project/2025/07/26/Floor-Plan-16-Surbacon-Cedar-Bangalore-5178463_1414_2000.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5178463",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2025/07/26/Floor-Plan-17-Surbacon-Cedar-Bangalore-5178463_1414_2000.jpg": {
+"bedrooms": [
+{
+"label": "Bedroom",
+"ft": [
+10.0,
+10.833
+]
+},
+{
+"label": "Bedroom",
+"ft": [
+10.167,
+12.75
+]
+}
+],
+"n_sizes": 2,
+"bhk_listed": 3,
+"sid": "s5178463",
+"min_short": 10.0,
+"status": "found 2 bedrooms for 3 BHK"
+},
+"https://img.staticmb.com/mbimages/project/2026/01/29/Floor-Plan-2-Aspen-Greens-At-The-Prestige-City-Bangalore-5340191_665_1178.JPG": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 4,
+"sid": "s5340191",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2026/01/29/Floor-Plan-3-Aspen-Greens-At-The-Prestige-City-Bangalore-5340191_661_1252.JPG": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 4,
+"sid": "s5340191",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2026/01/29/Floor-Plan-4-Aspen-Greens-At-The-Prestige-City-Bangalore-5340191_641_1221.JPG": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 4,
+"sid": "s5340191",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-52-Suraksha-Landmark-Bangalore-5074059_259_350.JPG": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5074059",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-53-Suraksha-Landmark-Bangalore-5074059_326_427.JPG": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5074059",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-54-Suraksha-Landmark-Bangalore-5074059_382_277.JPG": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5074059",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-101-Suraksha-Landmark-Bangalore-5074059_600_723.jpg": {
+"bedrooms": [
+{
+"label": "BedRoom",
+"ft": [
+11.0,
+11.75
+]
+},
+{
+"label": "BedRoom",
+"ft": [
+9.5,
+11.5
+]
+}
+],
+"n_sizes": 5,
+"bhk_listed": 3,
+"sid": "s5074059",
+"min_short": 9.5,
+"status": "found 2 bedrooms for 3 BHK"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-57-Suraksha-Landmark-Bangalore-5074059_452_229.JPG": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5074059",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-58-Suraksha-Landmark-Bangalore-5074059_448_254.JPG": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5074059",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-44-Prabhavathi-Paramount-Phase-2-Bangalore-5078516_768_912.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 1,
+"sid": "s5078516",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-46-Prabhavathi-Paramount-Phase-2-Bangalore-5078516_577_1024.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 1,
+"sid": "s5078516",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-50-Prabhavathi-Paramount-Phase-2-Bangalore-5078516_577_1024.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 1,
+"sid": "s5078516",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-49-Prabhavathi-Paramount-Phase-2-Bangalore-5078516_642_1024.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5078516",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-51-Prabhavathi-Paramount-Phase-2-Bangalore-5078516_525_738.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5078516",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-52-Prabhavathi-Paramount-Phase-2-Bangalore-5078516_525_738.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5078516",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-57-Prabhavathi-Paramount-Phase-2-Bangalore-5078516_315_249.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5078516",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-58-Prabhavathi-Paramount-Phase-2-Bangalore-5078516_398_416.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5078516",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-11-Mayfair-Anthem-Bangalore-5006053_570_928.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5006053",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2025/06/12/Floor-Plan-16-Annciya-Bliss-Bangalore-5095921_614_490.jpg": {
+"bedrooms": [
+{
+"label": "MASTERBEDROOM",
+"ft": [
+11.0,
+13.25
+]
+},
+{
+"label": "GUESTBEDROOM",
+"ft": [
+10.25,
+10.25
+]
+}
+],
+"n_sizes": 3,
+"bhk_listed": 2,
+"sid": "s5095921",
+"min_short": 10.25,
+"status": "read",
+"checked_by": "OCR"
+},
+"https://img.staticmb.com/mbimages/project/2025/06/12/Floor-Plan-15-Annciya-Bliss-Bangalore-5095921_614_767.jpg": {
+"bedrooms": [
+{
+"label": "GUESTBEDROOM",
+"ft": [
+10.0,
+11.25
+]
+},
+{
+"label": "MASTERBEDROOM",
+"ft": [
+10.0,
+11.25
+]
+},
+{
+"label": "CHILDREN BEDROOM",
+"ft": [
+9.083,
+10.0
+]
+}
+],
+"n_sizes": 3,
+"bhk_listed": 3,
+"sid": "s5095921",
+"min_short": 9.083,
+"status": "read",
+"checked_by": "OCR"
+},
+"https://img.staticmb.com/mbimages/project/2025/06/12/Floor-Plan-17-Annciya-Bliss-Bangalore-5095921_567_747.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5095921",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2025/07/11/Floor-Plan-14-Yashasvi-Green-Avenues--Bangalore-5095217_661_1372.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5095217",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2025/07/11/Floor-Plan-15-Yashasvi-Green-Avenues--Bangalore-5095217_654_1374.jpg": {
+"bedrooms": [
+{
+"label": "MASTERBEDROOM120\u00b0X15'4'",
+"ft": [
+15.333,
+20.0
+]
+},
+{
+"label": "GUESTBEDROOM",
+"ft": [
+15.333,
+20.0
+]
+}
+],
+"n_sizes": 3,
+"bhk_listed": 3,
+"sid": "s5095217",
+"min_short": 15.333,
+"status": "found 2 bedrooms for 3 BHK"
+},
+"https://img.staticmb.com/mbimages/project/2025/07/11/Floor-Plan-16-Yashasvi-Green-Avenues--Bangalore-5095217_661_1375.jpg": {
+"bedrooms": [],
+"n_sizes": 1,
+"bhk_listed": 3,
+"sid": "s5095217",
+"status": "bedrooms not found"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-2-DS-Max-Star-Nest-Bangalore-5095461_473_800.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5095461",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-3-DS-Max-Star-Nest-Bangalore-5095461_473_800.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5095461",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-4-DS-Max-Star-Nest-Bangalore-5095461_473_800.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5095461",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-5-DS-Max-Star-Nest-Bangalore-5095461_473_800.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5095461",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-1-Chaithnaya-Lo-Grow-Bangalore-5009546_704_1024.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5009546",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-2-Chaithnaya-Lo-Grow-Bangalore-5009546_444_1024.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5009546",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2020/08/21/Floor-Plan-3-SLV-Padmasiri-Bangalore-5188856_600_800.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5188856",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2020/08/21/Floor-Plan-4-SLV-Padmasiri-Bangalore-5188856_600_800.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5188856",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/2020/08/21/Floor-Plan-5-SLV-Padmasiri-Bangalore-5188856_600_800.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5188856",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-12-SJR-Park-Vista-Bangalore-5006581_372_963.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 2,
+"sid": "s5006581",
+"status": "no sizes printed"
+},
+"https://img.staticmb.com/mbimages/project/Floor-Plan-15-SJR-Park-Vista-Bangalore-5006581_411_782.jpg": {
+"bedrooms": [],
+"n_sizes": 0,
+"bhk_listed": 3,
+"sid": "s5006581",
+"status": "no sizes printed"
+}
+}
+}
